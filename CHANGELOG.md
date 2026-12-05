@@ -1,3 +1,5 @@
+## [0.1.35](https://github.com/act-security-labs/iam-truth/compare/v0.1.34...v0.1.35) (2026-12-05)
+
 ## [0.1.34](https://github.com/act-security-labs/iam-truth/compare/v0.1.33...v0.1.34) (2026-11-28)
 
 ## [0.1.33](https://github.com/act-security-labs/iam-truth/compare/v0.1.32...v0.1.33) (2026-11-21)
